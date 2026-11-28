@@ -1,4 +1,4 @@
-# Hi, I'm Trozovka (John Winsome Munar)
+# Hi, I'm John Winsome Munar, Master Mariner
 
 I'm a Master Mariner and I build practical tools for seafarers and for everyday work.
 
@@ -10,7 +10,7 @@ Android apps: coming soon to Google Play. Until then, download the APK from the 
 - **[PocketMOBAlert Free](https://github.com/Trozovka/pocketmobalert-free/releases/latest)**: Android man-overboard (MOB) alarm, phone to phone over Bluetooth.
 - **[PocketVDR Free](https://github.com/Trozovka/pocketvdr-free/releases/latest)**: Android voyage data recorder (VDR), works offline.
 - **[GPS Server for OpenCPN (Free)](https://github.com/Trozovka/gps-server-for-opencpn-free/releases/latest)**: Android phone as a Wi-Fi NMEA 0183 GPS for OpenCPN.
-- **[Trozovka Notes](https://github.com/Trozovka/Trozovka-Notes/releases/latest)**: Windows sticky notes, always on top.
+- **[Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes/releases/latest)**: Windows sticky notes, always on top.
 
 ## Pro versions and Windows tools (Gumroad)
 
