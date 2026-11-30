@@ -41,3 +41,5 @@ Kotlin / Android · Python · PowerShell · Git & GitHub Actions · OpenCPN / NM
 ## Contact
 
 Open an issue on any repo, or email trozovka@gmail.com.
+
+Also on: [Facebook](https://www.facebook.com/profile.php?id=61594726676574) · [Instagram](https://www.instagram.com/johnwinsomemunar) · [LinkedIn](https://www.linkedin.com/in/john-winsome-munar-b24302368) · [YouTube](https://www.youtube.com/@johnwinsomemunar) · [TikTok](https://www.tiktok.com/@trozovka)
