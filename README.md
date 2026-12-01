@@ -35,6 +35,23 @@ Where to get them:
 
 **Google Play:** all four apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here. Until then the downloads above are the way to install them. No ads in any app.
 
+## Why PocketVDR exists
+
+A ship's voyage data recorder keeps its data for a limited time. After an incident somebody has to save it, in time, and nobody on the bridge can see whether the recorder is working properly. Most of the time it all works. A prudent Master plans for the time it does not.
+
+PocketVDR is that plan. The principles behind it:
+
+1. **Set and forget.** One button when you join the ship, one when you sign off. Nothing to remember in between, because the moment you need the record is the moment you have no time for an app.
+2. **Your own record.** It lives on your phone and belongs to you. It does not depend on the ship's equipment, the company's server or anyone else's memory.
+3. **No internet, ever.** It records in mid-ocean exactly as it does in port, and it sends nothing anywhere.
+4. **It carries on by itself.** If the phone is switched off and on, recording starts again without being asked.
+5. **Open it in tools you already have.** The track opens in OpenCPN and in Google Earth, and as a position list in Excel. No special viewer, no account.
+6. **Mark the moment.** One tap saves the exact time and position of an incident, while you are still dealing with it.
+7. **You decide what is kept.** One line per day. Delete a day, delete everything, or let old days delete themselves.
+8. **Honest about what it is.** It records this phone's GPS: position, speed, heading and time. It is a personal record, not a type-approved VDR.
+
+Get it: [PocketVDR Free](https://github.com/Trozovka/pocketvdr-free)
+
 ## Windows tools
 
 - **[Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes/releases/latest)** (free, open source): sticky notes that stay on top.
