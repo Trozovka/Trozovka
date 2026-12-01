@@ -2,6 +2,19 @@
 
 I'm a Master Mariner and I build practical tools for seafarers and for everyday work.
 
+## Software for the bridge and the cargo office
+
+- **[TrimStab](https://trozovka.github.io/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro.
+- **[PassPlan](https://trozovka.github.io/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro.
+
+## Open-source engines
+
+Libraries for other programmers, and the parts my own apps are built on.
+
+- **[seafarer-route](https://github.com/Trozovka/seafarer-route)** (Rust): sea route and distance between two positions along the shipping lanes, with Suez, Panama and other passes you can avoid. Planning distances, not for navigation.
+- **[seafarer-ais](https://github.com/Trozovka/seafarer-ais)** (Rust): AIS decoder that can follow one ship and ignore the rest.
+- **[Android Toolkit for seafarer apps](https://github.com/Trozovka/android-toolkit-for-seafarer-apps)** (Kotlin): keeps an app running with the screen off; offline licence check.
+
 ## Free apps (GitHub)
 
 Android apps: coming soon to Google Play. Until then, download the APK from the links below.
@@ -36,7 +49,7 @@ All apps: [trozovka.gumroad.com](https://trozovka.gumroad.com)
 
 ## Tools
 
-Kotlin / Android · Python · PowerShell · Git & GitHub Actions · OpenCPN / NMEA 0183
+Kotlin / Android · Dart / Flutter · Rust · Python · HTML / CSS · PowerShell and shell scripts · Linux (WSL) · ADB · Git & GitHub Actions · OpenCPN / NMEA 0183 / AIS
 
 ## Contact
 
