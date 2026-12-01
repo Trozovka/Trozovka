@@ -15,26 +15,31 @@ Libraries for other programmers, and the parts my own apps are built on.
 - **[seafarer-ais](https://github.com/Trozovka/seafarer-ais)** (Rust): AIS decoder that can follow one ship and ignore the rest.
 - **[Android Toolkit for seafarer apps](https://github.com/Trozovka/android-toolkit-for-seafarer-apps)** (Kotlin): keeps an app running with the screen off; offline licence check.
 
-## Free apps (GitHub)
+## Android apps for seafarers
 
-Android apps: coming soon to Google Play. Until then, download the APK from the links below.
+What each app does, in one line:
 
-- **[WX Free for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers/releases/latest)**: Android marine weather app for slow ship satellite internet. Wind, pressure, tropical cyclones.
-- **[PocketMOBAlert Free](https://github.com/Trozovka/pocketmobalert-free/releases/latest)**: Android man-overboard (MOB) alarm, phone to phone over Bluetooth.
-- **[PocketVDR Free](https://github.com/Trozovka/pocketvdr-free/releases/latest)**: Android voyage data recorder (VDR), works offline.
-- **[GPS Server for OpenCPN (Free)](https://github.com/Trozovka/gps-server-for-opencpn-free/releases/latest)**: Android phone as a Wi-Fi NMEA 0183 GPS for OpenCPN.
-- **[Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes/releases/latest)**: Windows sticky notes, always on top.
+- **WX for Seafarers**: a weather chart for your voyage (wind, pressure, tropical storms) that downloads in a few hundred KB on slow ship internet, then works offline.
+- **PocketMOBAlert**: a man-overboard alarm using two phones. One goes with the person on deck; the other sounds an alarm if their signal is lost.
+- **PocketVDR**: your own voyage recorder. The phone records position, speed and heading with no internet; later you see the track and send it to OpenCPN or Google Earth.
+- **GPS Server for OpenCPN**: your phone becomes the GPS for OpenCPN on your laptop, over Wi-Fi.
 
-## Pro versions and Windows tools (Gumroad)
+Where to get them:
 
-- [WX Pro for Seafarers](https://trozovka.gumroad.com/l/wx-pro-for-seafarers): 10-day marine weather forecast
-- [PocketMOBAlert Pro](https://trozovka.gumroad.com/l/pocketmobalert-pro): man-overboard alarm, unlimited crew, OpenCPN waypoints
-- [PocketVDR Pro](https://trozovka.gumroad.com/l/pocketvdr-pro): voyage recorder with review and export
-- [GPS Server for OpenCPN (Pro)](https://trozovka.gumroad.com/l/opencpn-gps-server-pro): phone GPS for OpenCPN, no time limit
-- [Simple PDF Editor](https://trozovka.gumroad.com/l/simple-pdf-editor): Windows PDF merge, split, compress, edit
-- [Simple Photo & Video Resizer](https://trozovka.gumroad.com/l/simple-photo-video-resizer): Windows photo and video size reducer
+| | Free version | Pro version (one payment) |
+|---|---|---|
+| WX for Seafarers | [Download (GitHub)](https://github.com/Trozovka/wx-lite-for-cfarers/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/wx-pro-for-seafarers) |
+| PocketMOBAlert | [Download (GitHub)](https://github.com/Trozovka/pocketmobalert-free/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/pocketmobalert-pro) |
+| PocketVDR | [Download (GitHub)](https://github.com/Trozovka/pocketvdr-free/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/pocketvdr-pro) |
+| GPS Server for OpenCPN | [Download (GitHub)](https://github.com/Trozovka/gps-server-for-opencpn-free/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/opencpn-gps-server-pro) |
 
-All apps: [trozovka.gumroad.com](https://trozovka.gumroad.com)
+**Google Play:** all four apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here. Until then the downloads above are the way to install them. No ads in any app.
+
+## Windows tools
+
+- **[Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes/releases/latest)** (free, open source): sticky notes that stay on top.
+- **[Simple PDF Editor](https://trozovka.gumroad.com/l/simple-pdf-editor)** (Gumroad): merge, split, compress and edit PDF files.
+- **[Simple Photo & Video Resizer](https://trozovka.gumroad.com/l/simple-photo-video-resizer)** (Gumroad): make photos and videos smaller.
 
 ## Books
 
