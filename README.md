@@ -75,6 +75,6 @@ Kotlin / Android · Dart / Flutter · Rust · Python · HTML / CSS · PowerShell
 
 ## Contact
 
-Open an issue on any repo, or email trozovka@protonmail.com.
+Open an issue on any repo, or email hello@captainmunar.com.
 
 Also on: [Facebook](https://www.facebook.com/profile.php?id=61594726676574) · [Instagram](https://www.instagram.com/johnwinsomemunar) · [LinkedIn](https://www.linkedin.com/in/john-winsome-munar-b24302368) · [YouTube](https://www.youtube.com/@johnwinsomemunar) · [TikTok](https://www.tiktok.com/@trozovka)
