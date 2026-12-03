@@ -4,8 +4,8 @@ I'm a Master Mariner and I build practical tools for seafarers and for everyday 
 
 ## Software for the bridge and the cargo office
 
-- **[TrimStab](https://trozovka.github.io/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro.
-- **[PassPlan](https://trozovka.github.io/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro.
+- **[TrimStab](https://captainmunar.com/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro.
+- **[PassPlan](https://captainmunar.com/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro.
 
 ## Open-source engines
 
@@ -60,14 +60,14 @@ Get it: [PocketVDR Free](https://github.com/Trozovka/pocketvdr-free)
 
 ## Books
 
-- **[Command in Narrow Waters](https://trozovka.github.io/command-in-narrow-waters.html)** by Capt. John Winsome Munar: pilotage, self-pilotage, rivers and anchorages for ship Masters. Paperback ISBN 9798142539861 and Kindle on Amazon.
+- **[Command in Narrow Waters](https://captainmunar.com/command-in-narrow-waters.html)** by Capt. John Winsome Munar: pilotage, self-pilotage, rivers and anchorages for ship Masters. Paperback ISBN 9798142539861 and Kindle on Amazon.
 
 ## Writing
 
-- [Squat and Under-Keel Clearance: the Master's Quick Checks](https://trozovka.github.io/squat-and-ukc.html): UKC budget, Barrass formulas and a worked bar crossing, from Command in Narrow Waters
-- [Weather by Email at Sea](https://trozovka.github.io/weather-by-email-at-sea.html): GRIB and weather fax charts (GFS, ECMWF) by email on a ship with no internet
-- [The Master's General Account in One Workbook](https://trozovka.github.io/masters-general-account.html): crew wages, allotments, cash advances and bonded store in one checked Excel file
-- [Android from WSL2](https://trozovka.github.io/android-from-wsl2.html): adb, USB passthrough and wireless debugging from Ubuntu on Windows
+- [Squat and Under-Keel Clearance: the Master's Quick Checks](https://captainmunar.com/squat-and-ukc.html): UKC budget, Barrass formulas and a worked bar crossing, from Command in Narrow Waters
+- [Weather by Email at Sea](https://captainmunar.com/weather-by-email-at-sea.html): GRIB and weather fax charts (GFS, ECMWF) by email on a ship with no internet
+- [The Master's General Account in One Workbook](https://captainmunar.com/masters-general-account.html): crew wages, allotments, cash advances and bonded store in one checked Excel file
+- [Android from WSL2](https://captainmunar.com/android-from-wsl2.html): adb, USB passthrough and wireless debugging from Ubuntu on Windows
 
 ## Tools
 
