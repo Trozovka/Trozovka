@@ -1,5 +1,7 @@
 # Hi, I'm John Winsome Munar, Master Mariner
 
+Website: [captainmunar.com](https://captainmunar.com) · Code: [github.com/Trozovka](https://github.com/Trozovka)
+
 I'm a Master Mariner and I build practical tools for seafarers and for everyday work.
 
 ## Software for the bridge and the cargo office
