@@ -19,7 +19,7 @@ Libraries for other programmers, and the parts my own apps are built on.
 
 What each app does, in one line:
 
-- **WX for Seafarers**: a weather chart for your voyage (wind, pressure, tropical storms) that downloads in a few hundred KB on slow ship internet, then works offline.
+- **WX for Seafarers**: a weather chart for your voyage (wind, pressure, tropical storms) that downloads in a few hundred KB on slow internet at sea, then works offline.
 - **PocketMOBAlert**: a man-overboard alarm using two phones. One goes with the person on deck; the other sounds an alarm if their signal is lost.
 - **PocketVDR**: your own voyage recorder. The phone records position, speed and heading with no internet; later you see the track and send it to OpenCPN or Google Earth.
 - **GPS Server for OpenCPN**: your phone becomes the GPS for OpenCPN on your laptop, over Wi-Fi.
@@ -42,7 +42,7 @@ A ship's voyage data recorder keeps its data for a limited time. After an incide
 PocketVDR is that plan. The principles behind it:
 
 1. **Set and forget.** One button when you join the ship, one when you sign off. Nothing to remember in between, because the moment you need the record is the moment you have no time for an app.
-2. **Your own record.** It lives on your phone and belongs to you. It does not depend on the ship's equipment, the company's server or anyone else's memory.
+2. **Your own record.** It lives on your phone and belongs to you.
 3. **No internet, ever.** It records in mid-ocean exactly as it does in port, and it sends nothing anywhere.
 4. **It carries on by itself.** If the phone is switched off and on, recording starts again without being asked.
 5. **Open it in tools you already have.** The track opens in OpenCPN and in Google Earth, and as a position list in Excel. No special viewer, no account.
