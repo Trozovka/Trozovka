@@ -6,8 +6,8 @@ I'm a Master Mariner and I build tools for seafarers and for everyday work.
 
 ## Software for the bridge and the cargo office
 
-- **[TrimStab](https://captainmunar.com/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro.
-- **[PassPlan](https://captainmunar.com/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro.
+- **[TrimStab](https://captainmunar.com/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro unlock. Open source (GPLv3): [code](https://github.com/Trozovka/trimstab-releases).
+- **[PassPlan](https://captainmunar.com/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro unlock. Open source (GPLv3): [code](https://github.com/Trozovka/passplan-releases).
 
 ## Open-source engines
 
