@@ -6,8 +6,8 @@ I'm a Master Mariner and I build tools for seafarers and for everyday work.
 
 ## Software for the bridge and the cargo office
 
-- **[TrimStab](https://captainmunar.com/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro unlock. Open source (GPLv3): [code](https://github.com/Trozovka/trimstab-releases).
-- **[PassPlan](https://captainmunar.com/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro unlock. Open source (GPLv3): [code](https://github.com/Trozovka/passplan-releases).
+- **[TrimStab](https://captainmunar.com/trimstab/)**: draft survey, trim and stability for bulk carriers. Windows; Android coming. Free, with a one-time Pro unlock. Open source (GPLv3): [code](https://github.com/Trozovka/trimstab).
+- **[PassPlan](https://captainmunar.com/passplan/)**: passage planning and bridge calculations: routes from the ECDIS, UKC, tides, wheel-over, compass error, celestial. Windows; Android coming. Free, with a one-time Pro unlock. Open source (GPLv3): [code](https://github.com/Trozovka/passplan).
 
 ## Open-source engines
 
@@ -31,9 +31,9 @@ Each is one app, open source under GPLv3, free with a one-time Pro unlock inside
 | | Source code | Download |
 |---|---|---|
 | WX for Seafarers | [wx-lite-for-cfarers](https://github.com/Trozovka/wx-lite-for-cfarers) | [Latest release](https://github.com/Trozovka/wx-lite-for-cfarers/releases/latest) |
-| PocketMOBAlert | [pocketmobalert-free](https://github.com/Trozovka/pocketmobalert-free) | [Latest release](https://github.com/Trozovka/pocketmobalert-free/releases/latest) |
-| PocketVDR | [pocketvdr-free](https://github.com/Trozovka/pocketvdr-free) | [Latest release](https://github.com/Trozovka/pocketvdr-free/releases/latest) |
-| GPS Server for OpenCPN | [gps-server-for-opencpn-free](https://github.com/Trozovka/gps-server-for-opencpn-free) | [Latest release](https://github.com/Trozovka/gps-server-for-opencpn-free/releases/latest) |
+| PocketMOBAlert | [pocketmobalert](https://github.com/Trozovka/pocketmobalert) | [Latest release](https://github.com/Trozovka/pocketmobalert/releases/latest) |
+| PocketVDR | [pocketvdr](https://github.com/Trozovka/pocketvdr) | [Latest release](https://github.com/Trozovka/pocketvdr/releases/latest) |
+| GPS Server for OpenCPN | [gps-server-for-opencpn](https://github.com/Trozovka/gps-server-for-opencpn) | [Latest release](https://github.com/Trozovka/gps-server-for-opencpn/releases/latest) |
 
 **Google Play:** all four apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here, and the Pro unlock is bought there, inside the app. Until then the downloads above are the way to install them.
 
@@ -52,7 +52,7 @@ PocketVDR is that plan. The principles behind it:
 7. **You decide what is kept.** One line per day. Delete a day, delete everything, or let old days delete themselves.
 8. **Honest about what it is.** It records this phone's GPS: position, speed, heading and time. It is a personal record, not a type-approved VDR.
 
-Get it: [PocketVDR](https://github.com/Trozovka/pocketvdr-free)
+Get it: [PocketVDR](https://github.com/Trozovka/pocketvdr)
 
 ## Windows tools
 
