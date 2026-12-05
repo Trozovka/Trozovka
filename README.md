@@ -15,7 +15,7 @@ Libraries for other programmers, and the parts my own apps are built on.
 
 - **[seafarer-route](https://github.com/Trozovka/seafarer-route)** (Rust): sea route and distance between two positions along the shipping lanes, with Suez, Panama and other passes you can avoid. Planning distances, not for navigation.
 - **[seafarer-ais](https://github.com/Trozovka/seafarer-ais)** (Rust): AIS decoder that can follow one ship and ignore the rest.
-- **[Android Toolkit for seafarer apps](https://github.com/Trozovka/android-toolkit-for-seafarer-apps)** (Kotlin): keeps an app running with the screen off; offline licence check.
+- **[Android Toolkit for seafarer apps](https://github.com/Trozovka/android-toolkit-for-seafarer-apps)** (Kotlin): keeps an app running with the screen off.
 
 ## Android apps for seafarers
 
@@ -26,16 +26,16 @@ What each app does, in one line:
 - **PocketVDR**: your own voyage recorder. The phone records position, speed and heading with no internet; later you see the track and send it to OpenCPN or Google Earth.
 - **GPS Server for OpenCPN**: your phone becomes the GPS for OpenCPN on your laptop, over Wi-Fi.
 
-Where to get them:
+Each is one app, open source under GPLv3, free with a one-time Pro unlock inside. No ads in any app.
 
-| | Free version | Pro version (one payment) |
+| | Source code | Download |
 |---|---|---|
-| WX for Seafarers | [Download (GitHub)](https://github.com/Trozovka/wx-lite-for-cfarers/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/wx-pro-for-seafarers) |
-| PocketMOBAlert | [Download (GitHub)](https://github.com/Trozovka/pocketmobalert-free/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/pocketmobalert-pro) |
-| PocketVDR | [Download (GitHub)](https://github.com/Trozovka/pocketvdr-free/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/pocketvdr-pro) |
-| GPS Server for OpenCPN | [Download (GitHub)](https://github.com/Trozovka/gps-server-for-opencpn-free/releases/latest) | [Gumroad](https://trozovka.gumroad.com/l/opencpn-gps-server-pro) |
+| WX for Seafarers | [wx-lite-for-cfarers](https://github.com/Trozovka/wx-lite-for-cfarers) | [Latest release](https://github.com/Trozovka/wx-lite-for-cfarers/releases/latest) |
+| PocketMOBAlert | [pocketmobalert-free](https://github.com/Trozovka/pocketmobalert-free) | [Latest release](https://github.com/Trozovka/pocketmobalert-free/releases/latest) |
+| PocketVDR | [pocketvdr-free](https://github.com/Trozovka/pocketvdr-free) | [Latest release](https://github.com/Trozovka/pocketvdr-free/releases/latest) |
+| GPS Server for OpenCPN | [gps-server-for-opencpn-free](https://github.com/Trozovka/gps-server-for-opencpn-free) | [Latest release](https://github.com/Trozovka/gps-server-for-opencpn-free/releases/latest) |
 
-**Google Play:** all four apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here. Until then the downloads above are the way to install them. No ads in any app.
+**Google Play:** all four apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here, and the Pro unlock is bought there, inside the app. Until then the downloads above are the way to install them.
 
 ## Why PocketVDR exists
 
@@ -52,13 +52,13 @@ PocketVDR is that plan. The principles behind it:
 7. **You decide what is kept.** One line per day. Delete a day, delete everything, or let old days delete themselves.
 8. **Honest about what it is.** It records this phone's GPS: position, speed, heading and time. It is a personal record, not a type-approved VDR.
 
-Get it: [PocketVDR Free](https://github.com/Trozovka/pocketvdr-free)
+Get it: [PocketVDR](https://github.com/Trozovka/pocketvdr-free)
 
 ## Windows tools
 
 - **[Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes/releases/latest)** (free, open source): sticky notes that stay on top.
-- **[Simple PDF Editor](https://trozovka.gumroad.com/l/simple-pdf-editor)** (Gumroad): merge, split, compress and edit PDF files.
-- **[Simple Photo & Video Resizer](https://trozovka.gumroad.com/l/simple-photo-video-resizer)** (Gumroad): make photos and videos smaller.
+- **[Simple PDF Editor](https://github.com/Trozovka/simple-pdf-editor-releases/releases/latest)**: merge, split, compress and edit PDF files.
+- **[Simple Photo & Video Resizer](https://github.com/Trozovka/simple-photo-video-resizer-releases/releases/latest)**: make photos and videos smaller.
 
 ## Books
 
