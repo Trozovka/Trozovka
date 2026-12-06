@@ -56,7 +56,7 @@ Get it: [PocketVDR](https://github.com/Trozovka/pocketvdr)
 
 ## Windows tools
 
-- **[Kantan Notes](https://github.com/Trozovka/kantan-notes/releases/latest)** (open source, GPLv3): notes that stay on your desktop. Was Simple Sticky Notes.
+- **[Munar Notes](https://github.com/Trozovka/munar-notes/releases/latest)** (open source, GPLv3): notes that stay on your desktop.
 - **[Kantan PDF](https://github.com/Trozovka/simple-pdf-editor-releases/releases/latest)** (open source, AGPL-3.0): merge, split, compress, edit and redact PDF files. Was Simple PDF Editor.
 - **[Simple Photo & Video Resizer](https://github.com/Trozovka/simple-photo-video-resizer-releases/releases/latest)**: make photos and videos smaller.
 
