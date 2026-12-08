@@ -22,7 +22,6 @@ Libraries for other programmers, and the parts my own apps are built on.
 What each app does, in one line:
 
 - **WX for Seafarers**: a weather chart for your voyage (wind, pressure, tropical storms) that downloads in a few hundred KB on slow internet at sea, then works offline.
-- **PocketMOBAlert**: a man-overboard alarm using two phones. One goes with the person on deck; the other sounds an alarm if their signal is lost.
 - **PocketVDR**: your own voyage recorder. The phone records position, speed and heading with no internet; later you see the track and send it to OpenCPN or Google Earth.
 - **GPS Server for OpenCPN**: your phone becomes the GPS for OpenCPN on your laptop, over Wi-Fi.
 
@@ -31,7 +30,6 @@ Each is one app, open source under GPLv3, free with a one-time Pro unlock inside
 | | Source code | Download |
 |---|---|---|
 | WX for Seafarers | [wx-lite-for-cfarers](https://github.com/Trozovka/wx-lite-for-cfarers) | [Latest release](https://github.com/Trozovka/wx-lite-for-cfarers/releases/latest) |
-| PocketMOBAlert | [pocketmobalert](https://github.com/Trozovka/pocketmobalert) | [Latest release](https://github.com/Trozovka/pocketmobalert/releases/latest) |
 | PocketVDR | [pocketvdr](https://github.com/Trozovka/pocketvdr) | [Latest release](https://github.com/Trozovka/pocketvdr/releases/latest) |
 | GPS Server for OpenCPN | [gps-server-for-opencpn](https://github.com/Trozovka/gps-server-for-opencpn) | [Latest release](https://github.com/Trozovka/gps-server-for-opencpn/releases/latest) |
 
