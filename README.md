@@ -33,7 +33,7 @@ Each is one app, open source under GPLv3, free with a one-time Pro unlock inside
 | PocketVDR | [pocketvdr](https://github.com/Trozovka/pocketvdr) | [Latest release](https://github.com/Trozovka/pocketvdr/releases/latest) |
 | GPS Server for OpenCPN | [gps-server-for-opencpn](https://github.com/Trozovka/gps-server-for-opencpn) | [Latest release](https://github.com/Trozovka/gps-server-for-opencpn/releases/latest) |
 
-**Google Play:** all four apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here, and the Pro unlock is bought there, inside the app. Until then the downloads above are the way to install them.
+**Google Play:** the apps are in Google's closed testing now and are not yet open to the public there. When they are, the links will be added here, and the Pro unlock is bought there, inside the app. Until then the downloads above are the way to install them.
 
 ## Why PocketVDR exists
 
