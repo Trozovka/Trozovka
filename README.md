@@ -1,4 +1,4 @@
-Master Mariner. I write guides for ship Masters and build apps for seafarers.
+Master Mariner. I write guides for ship Masters and build apps for seafarers. Cisco-trained.
 
 The apps are offline-first. They are made for slow satellite internet and for no network at all.
 
