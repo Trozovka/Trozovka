@@ -19,6 +19,6 @@ The apps are offline-first. They are made for slow satellite internet and for no
 
 [captainmunar.com](https://captainmunar.com) · [Sponsor](https://github.com/sponsors/Trozovka)
 
-<a href="https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b"><img src="badges/cisco-networking-academy-1.png" width="90" alt="Ethical Hacker, issued by Cisco"></a>
+<a href="https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b/public_url"><img src="badges/cisco-networking-academy-1.png" width="90" alt="Ethical Hacker, issued by Cisco"></a>
 
 Security training, verified by Credly.
