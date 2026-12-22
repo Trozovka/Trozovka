@@ -21,4 +21,4 @@ The apps are offline-first. They are made for slow satellite internet and for no
 
 <a href="https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b/public_url"><img src="badges/cisco-networking-academy-1.png" width="90" alt="Cisco Networking Academy badge"></a>
 
-Cisco Networking Academy: Ethical Hacker ([Credly](https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b/public_url)).
+Cisco-trained. ([Credly](https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b/public_url))
