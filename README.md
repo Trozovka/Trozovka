@@ -19,5 +19,5 @@ The apps are offline-first. They are made for slow satellite internet and for no
 
 [captainmunar.com](https://captainmunar.com) · [Sponsor](https://github.com/sponsors/Trozovka)
 
-<a href="https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b/public_url"><img src="badges/cisco-networking-academy-1.png" width="90" alt="Cisco Networking Academy badge"></a>
+<a href="https://www.credly.com/badges/8be26ef9-4149-4e0a-a527-26ba6fba886b/public_url"><img src="badges/cisco-networking-academy-1.png" width="90" alt="Cisco Networking Academy badge"></a> <a href="https://www.credly.com/badges/421d3b43-82c4-41c4-86cf-792db8e46d1e/public_url"><img src="badges/cisco-data-science-essentials-python.png" width="90" alt="Cisco Networking Academy – Data Science Essentials With Python (Verified via Credly)" title="Cisco Networking Academy – Data Science Essentials With Python (Verified via Credly)"></a>
 
