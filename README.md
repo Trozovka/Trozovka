@@ -13,6 +13,12 @@ The apps are offline-first. They are made for slow satellite internet and for no
 - [Carmen Resizer](https://github.com/Trozovka/carmen-resizer): make photos and videos smaller. Windows, Linux.
 - [Carmen Sticky Notes](https://github.com/Trozovka/carmen-sticky-notes): notes that stay on the desktop. Windows, Linux.
 
+## Writings
+
+**The new IMSBC Code edition: what to look at before loading.** Amendment 08-25 is mandatory from 1 January 2027. Which cargoes are new, which ones changed, and which papers to have in hand before the loader starts. [Read it on captainmunar.com](https://captainmunar.com/new-imsbc-code-edition.html)
+
+[All writings](https://captainmunar.com/writings/)
+
 ## Guides
 
 [Books and articles](https://captainmunar.com/books/)
